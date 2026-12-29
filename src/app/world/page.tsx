@@ -42,7 +42,7 @@ export default function Page() {
           {COUNTRIES.map((c, i) => (
             <li key={c.slug}>
               <Link href={`/world/country/${c.slug}`} className="group block">
-                <DishPhoto id={c.cover} alt="" eager={i < 4} className="aspect-[4/3] w-full" />
+                <DishPhoto id={c.cover} alt="" eager={i < 2} priority={i === 0} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 48vw, 100vw" className="aspect-[4/3] w-full" />
                 <span className="link mt-3 block text-lg font-medium decoration-transparent! group-hover:decoration-current!">{c.name}</span>
                 <span className="text-soft block">{c.dishes.filter((d) => d.id !== c.cover).slice(0, 3).map((d) => d.name).join(", ")} and more</span>
               </Link>

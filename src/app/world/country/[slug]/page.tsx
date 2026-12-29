@@ -72,7 +72,7 @@ export default async function Page({ params }: PageProps<"/world/country/[slug]"
             const salt = t.sodium / 400;
             return (
               <li key={d.id} id={d.id} className="scroll-mt-24">
-                <DishPhoto id={d.id} alt={`${d.name}: ${d.line.charAt(0).toLowerCase()}${d.line.slice(1)}`} eager={i < 3} className="aspect-[4/3] w-full" />
+                <DishPhoto id={d.id} alt={`${d.name}: ${d.line.charAt(0).toLowerCase()}${d.line.slice(1)}`} eager={i < 2} priority={i === 0} sizes="(min-width: 1024px) 32vw, (min-width: 640px) 48vw, 100vw" className="aspect-[4/3] w-full" />
                 <p className="text-muted mt-4 text-[0.9375rem]">{[d.kind, ...tags(d)].join(" · ")}</p>
                 <h3 className="text-xl">{d.name}</h3>
                 <p className="text-soft">{d.line}</p>

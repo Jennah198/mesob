@@ -29,7 +29,7 @@ export default function Page() {
             </li>
           ))}
         </ol>
-        <Photo id="mezze" className="aspect-[4/3] w-full" />
+        <Photo id="mezze" eager sizes="(min-width: 1024px) 48vw, 100vw" className="aspect-[4/3] w-full" />
       </section>
 
       <section id="menus">

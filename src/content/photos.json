@@ -6,8 +6,9 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Beyaynetu.JPG",
-    "width": 1920,
-    "height": 1440
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAkABIByJYgCw7C4WhL7YADgAfBpkmpoSz8ZJAEEeslqfxUJOTmmO/YqtYQ+tKqglBBoQAAAAA=="
   },
   "platter": {
     "alt": "A large shared platter of injera with more than a dozen vegetable, egg and meat dishes",
@@ -17,7 +18,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Non-fasting_Beyaynetu_in_Yod_Abyssinia_2.jpg",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAQCdASoMAAkABIByJYgCdADViGAA/CAL6ILwvShFgaYku5ziSGyWOf9dLiun/XH0ewFi6jUzoR7nizBTEr06figIh7AA"
   },
   "combo": {
     "alt": "Injera topped with lentils, split peas, collard greens and cabbage, with rolled injera beside it",
@@ -27,7 +29,8 @@
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Veggie_combo_at_Fassil_Restaurant.jpg",
     "width": 1280,
-    "height": 720
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoMAAcABIByJZACdADb7Cxt4AD4q9LrCT1pEl9S9P8oFupx7B7Gw9p2kG62LhNUC1EkoAAA"
   },
   "stall": {
     "alt": "A fruit and vegetable stall in Ethiopia stacked with cabbages, tomatoes, onions, avocados, pumpkins and bananas",
@@ -37,7 +40,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_Fruit_market.JPG",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoMAAkABIByJZAC7AELgq55UlwAAP68DP34MsuPKJ97VV3ok2dhfa0X1pH4dKmQPs8lISM23Kd34AAA"
   },
   "fasting": {
     "alt": "A fasting plate in Lalibela with shiro, cabbage, beetroot, rice, potato and tomato salad on injera",
@@ -47,7 +51,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Lalibela-Ethiopie-Fasting_food.jpg",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoMAAkABIByJZgCdAD7E3HxaOAA9rwwDJ5Yb2thYH9dE+gfsVeOSZHd8SGXLnskSj2IDevoI+KgAA=="
   },
   "basket": {
     "alt": "A woman seen from behind carrying a basket of fruit on her head in Harar",
@@ -57,7 +62,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Woman_with_Fruit_Basket_-_New_Christian_Market_-_Harar_-_Ethiopia_(8752867415).jpg",
     "width": 1280,
-    "height": 1707
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAAgABIByJQBOgBwzETq5IAD+s/m+/2g0zfUXnG3Kt9o/l/YMimtNDKyM1t5IOjyAjdAZwwAAAA=="
   },
   "run": {
     "alt": "Women running together in the Great Ethiopian Run",
@@ -67,7 +73,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Womens_in_Great_Run_-_Ethiopia.jpg",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAkABIByJZwAAmjGxbHG/gAA/sB8Il/4Os6eDfNZ/N8vKzssRhjAlpWyJ9JqjStvejeEFS9NAJ9I4AA="
   },
   "chickpeas": {
     "alt": "Dried chickpeas in a ceramic bowl",
@@ -77,7 +84,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
     "width": 1280,
-    "height": 853
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoMAAgABIByJZgCdACUgmKAAP5ev+HTPdZYcMoy9h4UR9UGXdHLIxFApV6u8gAA"
   },
   "harvest": {
     "alt": "Farmers cutting teff by hand in a golden field in northern Ethiopia",
@@ -87,7 +95,8 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:The_Teff_Harvest,_Northern_Ethiopia_(3131617016).jpg",
     "width": 1280,
-    "height": 829
+    "height": 829,
+    "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMAAgABIByJagCdAD0ZM5YwAD944+JEhrqIAy6FkHCFqnzhXKw3lmcNdOib6FgAAA="
   },
   "world": {
     "alt": "Greek salad close up: tomato, cucumber, red onion, olives and crumbled feta with oregano",
@@ -96,8 +105,9 @@
     "licence": "CC0",
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Une_salade_grecque_%C3%A0_K%C3%B3kkino_Chori%C3%B3_(Cr%C3%A8te)_en_juillet_2021.jpg",
-    "width": 1600,
-    "height": 1200
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoMAAkABIByJbACdADckpvkAADhUmwfPwsNFvSYdBdeMetUw5wWQG/i0h5S2vi47Ax4grJLrdr59o7Gp9cXNnM5Kvhx8L+vAAA="
   },
   "mezze": {
     "alt": "A table of small Syrian dishes seen from above, with hummus, salads, fried cheese and lemon",
@@ -106,7 +116,8 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Syrian_meal.jpg",
-    "width": 1600,
-    "height": 1200
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoMAAkABIByJYwCdAYtBbXwuHqQAADia98x+7nJqzbsupfgGISZMu+T9Evj5/Qz9+Ddsc+mSE2GoKkSSvPJEnGRxDKwM/hNMAA="
   }
 }

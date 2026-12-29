@@ -70,7 +70,7 @@ export default function Home() {
           </p>
         </div>
         <div className="enter relative [animation-delay:60ms]">
-          <Photo id="table" eager className="aspect-[4/3] w-full lg:aspect-auto lg:h-[calc(100dvh-8rem)] lg:max-h-[46rem] lg:min-h-[32rem]" />
+          <Photo id="table" eager sizes="(min-width: 1024px) 58vw, 100vw" className="aspect-[4/3] w-full lg:aspect-auto lg:h-[calc(100dvh-8rem)] lg:max-h-[46rem] lg:min-h-[32rem]" />
           <Link href="/plate" className="bg-card absolute inset-x-3 bottom-3 flex items-center gap-4 rounded-xl p-3 pr-5 shadow-[var(--shadow)] sm:right-auto sm:bottom-4 sm:left-4 sm:max-w-sm">
             <Flower filled={[true, true, false, false, true, true]} className="size-16 shrink-0" />
             <span className="leading-snug">
@@ -106,7 +106,7 @@ export default function Home() {
       </section>
 
       <section className="wrap grid items-center gap-x-16 gap-y-10 pt-24 lg:grid-cols-[7fr_5fr] lg:pt-32">
-        <Photo id="combo" className="aspect-[3/2] w-full" />
+        <Photo id="combo" sizes="(min-width: 1024px) 55vw, 100vw" className="aspect-[3/2] w-full" />
         <div>
           <h2 className="title-lg">Lose or gain weight with food you know</h2>
           <p className="text-soft mt-4 text-lg">A daily target, the plate, full menus for ordinary and fasting days, and the exercise that fits.</p>
@@ -139,7 +139,7 @@ export default function Home() {
             ))}
           </ul>
         </div>
-        <Photo id="world" className="aspect-[4/3] w-full max-lg:order-first" />
+        <Photo id="world" sizes="(min-width: 1024px) 55vw, 100vw" className="aspect-[4/3] w-full max-lg:order-first" />
       </section>
 
       <section className="wrap pt-24 lg:pt-32">
@@ -160,7 +160,7 @@ export default function Home() {
       </section>
 
       <section className="wrap grid items-center gap-x-16 gap-y-10 pt-24 lg:grid-cols-[7fr_5fr] lg:pt-32">
-        <Photo id="harvest" className="aspect-[3/2] w-full" />
+        <Photo id="harvest" sizes="(min-width: 1024px) 55vw, 100vw" className="aspect-[3/2] w-full" />
         <div>
           <h2 className="title-lg">See where the facts come from</h2>
           <dl className="mt-8 border-b">

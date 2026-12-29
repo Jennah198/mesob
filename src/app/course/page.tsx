@@ -27,7 +27,7 @@ export default function Page() {
         {OUTLINE.map((stage, i) => (
           <li key={stage.id} id={stage.id} className="grid scroll-mt-24 gap-x-16 gap-y-6 lg:grid-cols-[5fr_7fr]">
             <div className="lg:sticky lg:top-24 lg:self-start">
-              <Photo id={stagePhoto(i)} className="aspect-[3/2] w-full" />
+              <Photo id={stagePhoto(i)} eager={i === 0} sizes="(min-width: 1024px) 38vw, 100vw" className="aspect-[3/2] w-full" />
               <h2 className="title-md mt-5">{i + 1}. {stage.title}</h2>
               <p className="text-soft mt-3 max-w-[42ch]">{stage.goal}</p>
             </div>

@@ -121,6 +121,24 @@ main:has(.show-grams:checked) .grams { display: inline; }
 
 dialog::backdrop { background: rgb(19 21 18 / .5); }
 
+.theme-icon {
+  transition: opacity .18s var(--ease-out), scale .28s cubic-bezier(0.22, 1, 0.36, 1), filter .2s var(--ease-out);
+  will-change: opacity, scale, filter;
+}
+
+html[data-theme-vt="circle-blur"]::view-transition-old(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html[data-theme-vt="circle-blur"]::view-transition-new(root) {
+  mix-blend-mode: normal;
+  animation: theme-circle-blur-reveal 700ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes theme-circle-blur-reveal {
+  from { clip-path: circle(0% at var(--theme-vt-origin, 100% 0%)); filter: blur(8px); }
+  to   { clip-path: circle(150% at var(--theme-vt-origin, 100% 0%)); filter: blur(0px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

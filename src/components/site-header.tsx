@@ -1,12 +1,13 @@
 "use client";
 
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 import { Flower } from "./flower";
 import { SearchDialog } from "./search-dialog";
+import { ThemeToggle } from "./theme-toggle";
 
 const LINKS = [
   { href: "/course", label: "Course" },
@@ -47,20 +48,7 @@ export function SiteHeader() {
           {links}
         </nav>
         <SearchDialog />
-        <button
-          type="button"
-          className="row text-soft grid size-11 place-items-center"
-          onClick={() => {
-            const dark = document.documentElement.classList.toggle("dark");
-            try {
-              localStorage.setItem("theme", dark ? "dark" : "light");
-            } catch {}
-          }}
-        >
-          <Sun className="hidden size-[1.125rem] dark:block" aria-hidden />
-          <Moon className="size-[1.125rem] dark:hidden" aria-hidden />
-          <span className="sr-only">Switch between light and dark</span>
-        </button>
+        <ThemeToggle />
         <button
           type="button"
           aria-expanded={open}

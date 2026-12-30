@@ -17,12 +17,7 @@ const length = (s: number) => {
  */
 export function VideoPlayer({ id, title, channel, seconds, amharic, note, featured }: Props) {
   const [playing, setPlaying] = useState(false);
-  const [fallbackJpg, setFallbackJpg] = useState(false);
   const wide = featured || playing;
-  const thumb = featured ? "hqdefault" : "mqdefault";
-  const thumbSrc = fallbackJpg
-    ? `https://i.ytimg.com/vi/${id}/${thumb}.jpg`
-    : `https://i.ytimg.com/vi_webp/${id}/${thumb}.webp`;
   return (
     <li className={`grid gap-x-6 gap-y-4 ${wide ? "" : "sm:grid-cols-[15rem_1fr] sm:items-start"}`}>
       <div className="bg-raised relative aspect-video overflow-hidden rounded-xl">
@@ -38,16 +33,13 @@ export function VideoPlayer({ id, title, channel, seconds, amharic, note, featur
         ) : (
           <button type="button" onClick={() => setPlaying(true)} className="group block size-full" aria-label={`Play ${title}`}>
             <Image
-              src={thumbSrc}
+              src={`https://i.ytimg.com/vi/${id}/${featured ? "hqdefault" : "mqdefault"}.jpg`}
               alt=""
               width={featured ? 480 : 320}
               height={featured ? 360 : 180}
               loading="lazy"
               decoding="async"
               fetchPriority="low"
-              onError={() => {
-                if (!fallbackJpg) setFallbackJpg(true);
-              }}
               className="size-full object-cover"
             />
             <span className={`absolute grid place-items-center rounded-full bg-white text-[#191d17] shadow-[var(--shadow)] transition-transform group-active:scale-95 ${featured ? "bottom-4 left-4 size-14" : "bottom-3 left-3 size-10"}`}>
